@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Android 13+: bắt buộc xin quyền lúc chạy để hiện thông báo "đồng bộ xong" -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PostSync">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.PostDetailActivity"
+            android:exported="false"
+            android:label="@string/title_detail"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <activity
+            android:name=".ui.CreatePostActivity"
+            android:exported="false"
+            android:label="@string/title_create"
+            android:parentActivityName=".ui.MainActivity" />
+
+    </application>
+
+</manifest>

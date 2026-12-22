@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PostSync</string>
+    <string name="title_detail">Chi tiết bài viết</string>
+    <string name="title_create">Tạo bài viết</string>
+
+    <!-- Hành động -->
+    <string name="action_retry">Thử lại</string>
+    <string name="action_create">Viết bài</string>
+    <string name="action_sync_now">Đồng bộ ngay</string>
+
+    <!-- Danh sách -->
+    <string name="empty_posts">Chưa có bài viết nào</string>
+    <string name="banner_offline">Đang hiển thị dữ liệu đã lưu. %1$s</string>
+    <string name="meta_post">Bài #%1$d · User %2$d</string>
+
+    <!-- Chi tiết -->
+    <string name="detail_from_cache">Bản lưu offline: không lấy được dữ liệu mới nhất từ máy chủ.</string>
+
+    <!-- Tạo bài viết -->
+    <string name="create_hint_title">Tiêu đề</string>
+    <string name="create_hint_body">Nội dung</string>
+    <string name="create_hint_user">User ID</string>
+    <string name="create_submit">Đăng bài</string>
+    <string name="create_error_title">Vui lòng nhập tiêu đề</string>
+    <string name="create_error_body">Vui lòng nhập nội dung</string>
+    <string name="create_error_user">User ID phải là số lớn hơn 0</string>
+    <string name="create_success">Đã gửi POST /posts, server trả về id = %1$d</string>
+
+    <!-- Lỗi -->
+    <string name="error_network">Không có kết nối mạng. Hãy kiểm tra Wi-Fi hoặc 4G rồi thử lại.</string>
+    <string name="error_http">Máy chủ báo lỗi (HTTP %1$d). Vui lòng thử lại sau.</string>
+    <string name="error_unknown">Đã xảy ra lỗi không xác định.</string>
+
+    <!-- Đồng bộ nền và thông báo -->
+    <string name="sync_scheduled">Đã xếp lịch đồng bộ. Sẽ chạy ngay khi có mạng.</string>
+    <string name="notif_permission_denied">Bạn chưa cấp quyền thông báo nên sẽ không thấy thông báo đồng bộ xong.</string>
+    <string name="channel_sync_name">Đồng bộ bài viết</string>
+    <string name="channel_sync_desc">Thông báo khi đồng bộ bài viết xong</string>
+    <string name="notif_sync_title">Đồng bộ hoàn tất</string>
+    <string name="notif_sync_text">Đã cập nhật %1$d bài viết</string>
+</resources>
